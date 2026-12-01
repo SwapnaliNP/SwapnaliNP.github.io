@@ -40,7 +40,7 @@
 
     <div class="hero-meta">
       <span><span class="sigil">loc:</span> Seattle, WA</span>
-      <span><span class="sigil">exp:</span> ~5 yrs · ML / data engineering</span>
+      <span><span class="sigil">exp:</span> 3.5 yrs DS/ML · ML / data engineering</span>
       <span><span class="sigil">focus:</span> LLMs · computer vision · applied statistics</span>
     </div>
 
@@ -55,7 +55,7 @@
       <span class="prompt"><span class="arrow">➜</span> ~</span><span class="cmd">cat</span><span class="comment">about.md</span>
     </div>
     <div class="about-text">
-      <p>I build production ML systems that bridge the gap between ambitious AI research and real-world engineering. Over the past 5+ years across Western EcoSystems Technology, Stevens Institute AI Sec Lab, L&T, and Persistent Systems, my focus has been on designing end-to-end platforms, from Data Engineering best practices and LLM/RAG workflows to Computer Vision and edge deployments. I view data science as an interplay between high model integrity and direct business impact.</p>
+      <p>I build production ML systems that bridge the gap between ambitious AI research and real-world engineering. Across Western EcoSystems Technology, Stevens Institute AI Sec Lab, L&T, and Persistent Systems, my focus has been on designing end-to-end platforms, from Data Engineering best practices and LLM/RAG workflows to Computer Vision and edge deployments. I view data science as an interplay between high model integrity and direct business impact.</p>
       <p>When I’m not building, you’ll usually find me staying at the forefront of the field, just tinkering with new models on Hugging Face, or reading deep dives on Medium. 
 That same curiosity extends to neuroplasticity and to figuring out how the human brain rewires itself, a perspective that often shapes the way I think about machine intelligence. To recharge and keep things in a fresh frame, I step away from screens to sketch and paint landscapes, or head out for a long hike. I’m always open to meaningful collaborations, intriguing conversations around emerging AI, or building tools that actually matter together, so feel free to reach out!</p>
     </div>
@@ -74,8 +74,8 @@ That same curiosity extends to neuroplasticity and to figuring out how the human
           <span class="card-title">ETF Portfolio Optimizer</span>
           <span class="card-kind">independent</span>
         </div>
-        <p class="card-desc">Fine-tuned FinGPT with LoRA adapters over 500 ETF funds and macroeconomic data, served through a RAG pipeline for real-time recommendations. A 5–15 minute CI/CD price-monitoring loop on TimescaleDB and yfinance drives dynamic rebalancing decisions.</p><p class="flow-label">Workflow</p><div class="flow"><span class="step">Market and macro data (yfinance)</span><span class="arr">&#8594;</span><span class="step">TimescaleDB - prices refresh every 10 min</span><span class="arr">&#8594;</span><span class="step">FinGPT fine-tuned with LoRA</span><span class="arr">&#8594;</span><span class="step">RAG retrieval over fund data</span><span class="arr">&#8594;</span><span class="step">Portfolio optimization (cvxpy)</span><span class="arr">&#8594;</span><span class="step">Rebalance recommendation</span></div></p>
-        <div class="tags"><span class="tag">LoRA</span><span class="tag">RAG</span><span class="tag">TimescaleDB</span><span class="tag">yfinance</span><span class="tag">CI/CD</span></div>
+        <p class="card-desc">Fine-tuned FinGPT with LoRA adapters over 500 ETF funds and macroeconomic data, served through a RAG pipeline for real-time recommendations. A price-monitoring loop on TimescaleDB and yfinance, refreshing prices every 10 minutes, drives dynamic rebalancing decisions.</p><p class="flow-label">Workflow</p><div class="flow"><span class="step">Market and macro data (yfinance)</span><span class="arr">&#8594;</span><span class="step">TimescaleDB - prices refresh every 10 min</span><span class="arr">&#8594;</span><span class="step">FinGPT fine-tuned with LoRA</span><span class="arr">&#8594;</span><span class="step">RAG retrieval over fund data</span><span class="arr">&#8594;</span><span class="step">Portfolio optimization (cvxpy)</span><span class="arr">&#8594;</span><span class="step">Rebalance recommendation</span></div></p>
+        <div class="tags"><span class="tag">LoRA</span><span class="tag">RAG</span><span class="tag">TimescaleDB</span><span class="tag">yfinance</span><span class="tag">cvxpy</span></div>
         <span class="card-link disabled">case study — code private</span>
       </article>
 
@@ -92,10 +92,10 @@ That same curiosity extends to neuroplasticity and to figuring out how the human
       <article class="card">
         <div class="card-head">
           <span class="card-title">Yahoo Music Recommender</span>
-          <span class="card-kind">kaggle · 2nd place</span>
+          <span class="card-kind">kaggle · AAI 627</span>
         </div>
-        <p class="card-desc">Built a recommendation pipeline in PySpark over a large, hierarchical listening dataset, testing ~20 statistical and ensemble methods before landing on the final model. Scored 0.891 and placed 2nd in the class Kaggle competition.</p><p class="flow-label">Workflow</p><div class="flow"><span class="step">User listening history</span><span class="arr">&#8594;</span><span class="step">Match by track, album, artist, genre IDs</span><span class="arr">&#8594;</span><span class="step">Score candidates (artist 0.25, genre 0.05)</span><span class="arr">&#8594;</span><span class="step">Rank candidates</span><span class="arr">&#8594;</span><span class="step">Top 3 tracks per user</span></div></p>
-        <div class="tags"><span class="tag">PySpark</span><span class="tag">Ensemble Learning</span><span class="tag">ROC / RMSE</span></div>
+        <p class="card-desc">Built a recommendation pipeline in Python and NumPy over the Yahoo Music listening dataset for the AAI 627 Kaggle competition (team project). Candidate tracks are matched against each user's history by track, album, artist, and genre, scored with artist weight 0.25 and genre weight 0.05, and ranked to select 3 tracks per user.</p><p class="flow-label">Workflow</p><div class="flow"><span class="step">User listening history</span><span class="arr">&#8594;</span><span class="step">Match by track, album, artist, genre IDs</span><span class="arr">&#8594;</span><span class="step">Score candidates (artist 0.25, genre 0.05)</span><span class="arr">&#8594;</span><span class="step">Rank candidates</span><span class="arr">&#8594;</span><span class="step">Top 3 tracks per user</span></div></p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Recommendation Systems</span></div>
         <a class="card-link" href="https://github.com/SwapnaliNP/Yahoo-Music-Recommender" target="_blank" rel="noopener">→ github.com/Yahoo-Music-Recommender</a>
       </article>
 
@@ -143,11 +143,7 @@ That same curiosity extends to neuroplasticity and to figuring out how the human
       </div>
       <div class="exp-loc">Seattle, WA</div>
       <ul class="exp-bullets">
-        <li>Engineered and productionized 10+ multi-modal computer vision systems (classification, detection, segmentation, tracking) in Azure ML, improving F1 score by 20–25%.</li>
-        <li>Fine-tuned and deployed an end-to-end GenAI RAG pipeline (Python, Pinecone, GitLab CI/CD) that turned lengthy technical RFPs into concise summaries, eliminating 400+ hours of manual analysis.</li>
-        <li>Built a synthetic data pipeline with Stable Diffusion to simulate rare wildlife classes, boosting minority-class F1 by 20% while reducing model drift and bias.</li>
-        <li>Reduced manual field survey time by 60% with a computer vision carcass-detection model processing GIS data alongside field, GIS, and drone teams.</li>
-        <li>Optimized CLIP-based transformer inference for semantic segmentation, accelerating deployment speed 2x.</li>
+        <li>Productionized 10+ multimodal computer vision models (classification, detection, segmentation, tracking) on Azure ML and AWS SageMaker</li><li>Reduced field-survey cost by 60% with a real-time carcass-detection model on infrared drone imagery, built with field, GIS, and drone teams</li><li>Shrunk the edge model 35% (3.4 MB to 2.2 MB) with int8 quantization, pruning, and distillation for an ARM Ethos-U55 device</li><li>Built a Llama2 RAG pipeline (LangChain, Pinecone) that eliminated 400+ hours of manual RFP analysis</li><li>Cut manual annotation effort 45% and iteration cycles 25% with CLIP-based pre-labeling; built a bat-species audio classifier at 15 ms inference (ExecuTorch, TensorRT)</li>
       </ul>
     </div>
 
@@ -158,7 +154,7 @@ That same curiosity extends to neuroplasticity and to figuring out how the human
       </div>
       <div class="exp-loc">Hoboken, NJ</div>
       <ul class="exp-bullets">
-        <li>Raised suicide-risk sentiment detection F1 from 0.78 to 0.85 across 1M+ social media posts with an end-to-end Apache Flink pipeline and ensembled forecasting models.</li>
+        <li>Modeled suicide-risk signals across 1M+ social media posts, reaching an F2 score of 0.833 at 30 days and 0.843 best overall.</li>
         <li>Quantified cascading failure patterns across 10,779 transmission outages and 6,687 cascading events using NetworkX and spatial propagation analysis, presenting findings at a university research symposium.</li>
       </ul>
     </div>
